@@ -1,0 +1,58 @@
+* Schedule
+:PROPERTIES:
+:ID:       3a8c1eea-bbc1-4c57-b208-0fd4eec5a198
+:END:
+
+| Day    | Begin |   End | Lesson                                              | Episodes                           | Lecturer |
+|--------+-------+-------+-----------------------------------------------------+------------------------------------+----------|
+| Nov 18 | 09:00 | 09:15 | Welcome, Introduction                               |                                    | All      |
+|        | 09:15 | 10:30 | Unix Shell                                          | [[https://swcarpentry.github.io/shell-novice/02-filedir.html][1 - Introduction]]                   | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/shell-novice/02-filedir.html][2 - Navigating Files and Dirs]]      | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/shell-novice/03-create.html][3 - Working with Files and Dirs]]    | Carsten  |
+|        | 10:30 | 11:00 | Break                                               |                                    |          |
+|        | 11:00 | 12:30 | Unix Shell                                          | [[https://swcarpentry.github.io/shell-novice/04-pipefilter.html][4 - Pipes and Filters]]              | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/shell-novice/05-loop.html][5 - Loops]]                          | Carsten  |
+|        | 12:30 | 13:30 | Lunch                                               |                                    |          |
+|        | 13:30 | 15:00 | Unix Shell                                          | [[https://swcarpentry.github.io/shell-novice/06-script.html][6 - Shell Scripts]]                  | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/shell-novice/07-find.html][7 - Finding Things]]                 | Carsten  |
+|        | 15:00 | 16:00 | Buffer time for practice and Q&A                    |                                    | Carsten  |
+|        |       |       |                                                     |                                    |          |
+| Nov 19 | 09:00 | 09:15 | Welcome back, Recap Day 1, Intro Day 2              |                                    |          |
+|        | 09:15 | 10:30 | Version control with Git                            | [[https://swcarpentry.github.io/git-novice/01-basics.html][1 - Automated Version Control]]      | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/git-novice/02-setup.html][2 - Setting up Git]]                 | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/git-novice/03-create.html][3 - Creating a Repository]]          | Carsten  |
+|        | 10:30 | 11:00 | Break                                               |                                    |          |
+|        | 11:00 | 12:30 | Version control with Git                            | [[https://swcarpentry.github.io/git-novice/04-changes.html][4 - Tracking Changes]]               | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/git-novice/05-history.html][5 - Exploring History]]              | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/git-novice/06-ignore.html][6 - Ignoring Things]]                | Carsten  |
+|        | 12:30 | 13:30 | Lunch                                               |                                    |          |
+|        | 13:30 | 15:00 | Version control with Git                            | [[https://swcarpentry.github.io/git-novice/07-github.html][7 - Remotes]]                        | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/git-novice/08-collab.html][8 - Collaborating]]                  | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/git-novice/09-conflict.html][9 - Conflicts]]                      | Carsten  |
+|        | 15:00 | 15:30 | Break                                               |                                    |          |
+|        | 15:30 | 17:00 | Version control with Git                            | [[https://swcarpentry.github.io/git-novice/10-open.html][10 - Open Science]]                  | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/git-novice/11-licensing.html][11 - Licensing]]                     | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/git-novice/12-citation.html][12 - Citation]]                      | Carsten  |
+|        |       |       |                                                     | [[https://swcarpentry.github.io/git-novice/13-hosting.html][13 - Hosting]]                       | Carsten  |
+|        |       |       |                                                     |                                    |          |
+| Nov 20 | 09:00 | 09:15 | Welcome, Introduction                               |                                    |          |
+|        | 09:15 | 10:30 | Plotting and Programming in Python                  | [[http://swcarpentry.github.io/python-novice-gapminder/01-run-quit.html][1 - Running and Quitting]]           | Carsten  |
+|        |       |       |                                                     | [[http://swcarpentry.github.io/python-novice-gapminder/02-variables.html][2 - Variables and Assignment]]       | Carsten  |
+|        |       |       |                                                     | [[http://swcarpentry.github.io/python-novice-gapminder/03-types-conversion.html][3 - Data Types and Type Conversion]] | Carsten  |
+|        |       |       |                                                     | [[http://swcarpentry.github.io/python-novice-gapminder/04-built-in.html][4 - Built-In functions]]             | Carsten  |
+|        | 10:30 | 11:00 | Break                                               |                                    |          |
+|        | 11:00 | 12:30 | Plotting and Programming in Python                  | [[http://swcarpentry.github.io/python-novice-gapminder/06-libraries.html][5 - Libraries]]                      | Carsten  |
+|        |       |       |                                                     | [[http://swcarpentry.github.io/python-novice-gapminder/07-reading-tabular.html][6 - Reading tabular data]]           | Carsten  |
+|        | 12:30 | 13:30 | Lunch                                               |                                    |          |
+|        | 13:30 | 15:00 | Plotting and Programming with Python                | [[http://swcarpentry.github.io/python-novice-gapminder/08-data-frames.html][7 - Pandas DataFrames]]              | Carsten  |
+|        | 15:00 | 15:30 | Break                                               |                                    |          |
+|        | 15:30 | 17:00 | Plotting and Programming with Python                | [[http://swcarpentry.github.io/python-novice-gapminder/09-plotting.html][8 - Plotting]]                       | Carsten  |
+|        |       |       |                                                     |                                    |          |
+|        |       |       |                                                     | [[http://swcarpentry.github.io/python-novice-gapminder/11-lists.html][9 - Lists]]                          |          |
+|        |       |       |                                                     | [[http://swcarpentry.github.io/python-novice-gapminder/12-for-loops.html][10 - For loops]]                     |          |
+|        |       |       |                                                     | [[http://swcarpentry.github.io/python-novice-gapminder/13-conditionals.html][11 - Conditionals]]                  |          |
+|        |       |       |                                                     | [[http://swcarpentry.github.io/python-novice-gapminder/16-writing-functions.html][12 - Writing your own functions]]    |          |
+|        |       |       |                                                     |                                    |          |
+| Nov 21 | 09:00 | 16:00 | Introduction to the Electronic Lab Notebook OpenBIS |                                    | Kristian |
+|        |       |       |                                                     |                                    |          |
+| Nov 22 | 09:00 | 16:00 | Introduction to Image Data Management with OMERO    |                                    | Carsten  |
